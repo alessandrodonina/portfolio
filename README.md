@@ -14,4 +14,4 @@ Sito statico per GitHub Pages.
 
 Nel file contenuti: `aside` è l'immagine accanto al testo, `gallery` le immagini sotto, `cover` la copertina, `download` il pulsante di download di un progetto. Ogni immagine ha `src` e `caption` (solo descrizione, senza numeri di figura).
 
-Pubblicazione: carica il contenuto nella radice del repository, poi Settings > Pages > Deploy from a branch > main > /(root).
+Pubblicazione: imposta una volta Settings > Pages > Build and deployment > Source su GitHub Actions. Da quel momento, ogni push su `main` avvia la build Jekyll e pubblica il sito.
