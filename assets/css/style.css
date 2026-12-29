@@ -257,7 +257,7 @@ h1 span {
   grid-template-columns: 260px 1fr;
   column-gap: 50px;
   row-gap: 25px;
-  padding: 65px 0 0;
+  padding: 65px 0 20px;
   border-top: 1px solid var(--line);
   align-items: center;
 }
