@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <style>
-    .mark { fill: #000; }
-    @media (prefers-color-scheme: dark) {
-      .mark { fill: #fff; }
-    }
-  </style>
-  <text class="mark" x="1" y="46" font-family="Arial, sans-serif" font-size="40" font-weight="700">AD</text>
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="t" height="1024" role="img" viewBox="0 0 1024 1024" width="1024">
+  <title id="t">AD</title>
+  <g id="sfondo">
+    <path d="M0 0H1024V1024H0Z" fill="#000000"/>
+    <path d="M1024 0V1024H0Z" fill="#FBAF00"/>
+    <path d="M0 984L984 0H1024V40L40 1024H0Z" fill="#FFFFFF"/>
+  </g>
+  <path d="M96 528L248 112L376 112L498.03 445.97L421.86 522.14L391.85 440L232.15 440L200 528ZM261.38 360L362.62 360L312 221.47Z" fill="#FFFFFF" fill-rule="evenodd" id="A"/>
+  <path d="M624 496H720A208 208 0 0 1 720 912H496V624ZM648 600L600 648V808H720A104 104 0 0 0 720 600Z" fill="#000000" fill-rule="evenodd" id="D"/>
 </svg>

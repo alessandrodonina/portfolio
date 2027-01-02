@@ -1,6 +1,6 @@
 window.PORTFOLIO = {
   "name": "Alessandro Donina",
-  "intro": "MSc Aerospace Engineering student at Politecnico di Torino,\nspecializing in aerodynamics",
+  "intro": "MSc Aerospace Engineering student at Politecnico di Torino",
   "about": [
     "I am a final-year Master’s student in Aerospace Engineering at Politecnico di Torino, specializing in aerodynamics.",
     "An early interest in science and aeronautics led me to aerospace engineering. During my Bachelor’s degree, I became particularly interested in fluid dynamics and chose to specialize in aerodynamics for my Master’s studies.",
